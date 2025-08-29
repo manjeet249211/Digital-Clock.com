@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>🕰️ Clock Dashboard</h1>
+
+    <div class="section 1">
+        <h2>Local Time</h2>
+        <div id="clockDisplay">00:00:00</div>
+    </div>
+
+    <div class="section 2">
+        <h2>🌍 World Clock</h2>
+        <div class="world-clock" id="worldClockList"></div>
+    </div>
+
+    <div class="section 3">
+        <h2>⏱️ Stopwatch</h2>
+        <div id="stopwatchDisplay">00:00:00</div>
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="stopStopwatch()">Stop</button>
+        <button onclick="resetStopwatch()">Reset</button>
+    </div>
+
+    <div class="section 4">
+        <h2>⏰ Alarm</h2>
+        <input type="time" id="alarmInput" />
+        <select id="ampmSelector">
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select>
+        <select id="onclick">
+            <option value="ON">ON</option>
+            <option value="OFF">OFF</option>
+        </select>
+        <button onclick="setAlarm()">Set Alarm</button>
+        <audio id="alarmSound" preload="auto">
+  <source src="fire_alarm.mp3" type="audio/mpeg">
+</audio>
+    </div>
+
+    <div class="section 5">
+        <h3>⏳ Timer</h3>
+        <div class="timer-inputs">
+            <label>Hours: <input type="number" id="timerHours" placeholder="0" /></label>
+            <label>Minutes: <input type="number" id="timerMinutes" placeholder="0" /></label>
+            <label>Seconds: <input type="number" id="timerSeconds" placeholder="0" /></label>
+        </div>
+
+        <div id="timerDisplay">00:00:00</div>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="stopTimer()">Stop</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <audio id="timerSound" src="fire_alarm.mp3" preload="auto" controls style="display:none;"></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
